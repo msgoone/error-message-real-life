@@ -1,0 +1,1 @@
+{"description":"One line: the funniest error message for real life — HTTP 429 for 'Are we there yet?'","engines":{"node":">=22"},"name":"funniest-error-message-real-life","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
